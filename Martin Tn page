@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Marketing in Martin, TN | SORT Digital</title>
+<meta name="description" content="Martin, TN digital marketing, SEO and website design for local businesses. Get found on Google. Book your free online-presence audit today.">
+<link rel="canonical" href="https://sortdigital.co/martin-tn-digital-marketing/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Digital Marketing in Martin, TN | SORT Digital">
+<meta property="og:description" content="SEO, Google Business Profile, websites and AI tools for businesses in Martin and West Tennessee. Free online-presence audit.">
+<meta property="og:url" content="https://sortdigital.co/martin-tn-digital-marketing/">
+<meta name="geo.region" content="US-TN">
+<meta name="geo.placename" content="Martin">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "SORT Digital",
+  "url": "https://sortdigital.co/martin-tn-digital-marketing/",
+  "telephone": "+1-315-953-6939",
+  "email": "hello@sortdigital.co",
+  "description": "Digital marketing agency in Martin, Tennessee offering SEO, Google Business Profile optimization, website design, social media marketing and AI tools.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Martin",
+    "addressRegion": "TN",
+    "addressCountry": "US"
+  },
+  "areaServed": ["Martin, TN", "Union City, TN", "Dresden, TN", "Paris, TN", "Jackson, TN", "West Tennessee"],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Local SEO"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Google Business Profile optimization"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website design"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social media marketing"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI chat assistants"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How long does SEO take for a Martin, TN business?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Most local businesses see better Google Maps visibility within a few weeks. Ranking higher on Google search usually takes 3 to 6 months of steady work."}},
+    {"@type": "Question", "name": "Do I need a new website?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Not always. Your free audit shows whether your current site can be improved or needs replacing."}},
+    {"@type": "Question", "name": "Do you only work with businesses in Martin?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No. SORT Digital is based in Martin and serves all of West Tennessee, and works with businesses nationwide online."}},
+    {"@type": "Question", "name": "How much does digital marketing cost?",
+     "acceptedAnswer": {"@type": "Answer", "text": "We offer three plans that can be bought separately, with no long-term contracts. Your free audit includes a recommendation for your budget."}}
+  ]
+}
+</script>
+
+<style>
+  :root { --lime: #E8FF4A; --black: #0E0E10; --ink: #F5F5F5; --muted: #B5B5BA; --card: #18181B; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--black); color: var(--ink); line-height: 1.6; }
+  a { color: var(--lime); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 18px 0; border-bottom: 1px solid #26262b; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-weight: 800; font-size: 26px; color: var(--ink); text-decoration: none; letter-spacing: -0.5px; }
+  .logo span { color: var(--lime); }
+  .btn { display: inline-block; background: var(--lime); color: var(--black); font-weight: 700; padding: 14px 26px; border-radius: 999px; text-decoration: none; border: 0; cursor: pointer; font-size: 16px; }
+  .btn-ghost { background: transparent; color: var(--lime); border: 2px solid var(--lime); }
+  .hero { padding: 72px 0 56px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
+  .tag { display: inline-block; background: var(--lime); color: var(--black); font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; text-transform: uppercase; letter-spacing: .5px; }
+  h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.1; margin-bottom: 18px; }
+  h1 em { font-style: normal; color: var(--lime); }
+  .lead { color: var(--muted); font-size: 18px; margin-bottom: 28px; }
+  .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-img { width: 100%; border-radius: 18px; aspect-ratio: 4/3; object-fit: cover; background: var(--card); border: 2px solid var(--lime); }
+  section { padding: 56px 0; }
+  h2 { font-size: clamp(26px, 3.5vw, 36px); margin-bottom: 14px; }
+  .sub { color: var(--muted); margin-bottom: 30px; max-width: 680px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+  .card { background: var(--card); border-radius: 16px; padding: 24px; border-top: 4px solid var(--lime); }
+  .card h3 { font-size: 19px; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 15px; }
+  .why li { list-style: none; padding: 12px 0 12px 34px; position: relative; border-bottom: 1px solid #26262b; }
+  .why li::before { content: ""; position: absolute; left: 0; top: 18px; width: 18px; height: 18px; border-radius: 50%; background: var(--lime); }
+  .steps { counter-reset: s; }
+  .steps .card::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--lime); color: var(--black); font-weight: 800; margin-bottom: 12px; }
+  .areas { display: flex; flex-wrap: wrap; gap: 10px; }
+  .areas span { border: 1px solid var(--lime); color: var(--lime); padding: 8px 16px; border-radius: 999px; font-size: 14px; }
+  details { background: var(--card); border-radius: 12px; padding: 18px 22px; margin-bottom: 12px; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { color: var(--muted); margin-top: 10px; }
+  .audit { background: var(--lime); color: var(--black); border-radius: 22px; padding: 44px; }
+  .audit h2 { color: var(--black); }
+  .audit p { margin-bottom: 22px; }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  input, textarea { width: 100%; padding: 14px 16px; border-radius: 12px; border: 2px solid var(--black); font: inherit; background: #fff; color: var(--black); }
+  textarea { grid-column: 1 / -1; min-height: 90px; }
+  form .btn { grid-column: 1 / -1; background: var(--black); color: var(--lime); }
+  footer { padding: 30px 0 40px; color: var(--muted); font-size: 14px; border-top: 1px solid #26262b; margin-top: 40px; }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; padding-top: 44px; } form { grid-template-columns: 1fr; } .audit { padding: 28px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="https://sortdigital.co/">sort<span>.</span>digital</a>
+    <a class="btn" href="#audit">Free audit</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="tag">Martin, Tennessee</span>
+      <h1>Digital Marketing in Martin, TN That Gets You <em>Found on Google</em></h1>
+      <p class="lead">When people in Martin search for a business like yours, do they find you or your competitor? SORT Digital is a digital marketing agency based right here in Martin, Tennessee. We help local businesses show up on Google, win more customers and spend less time worrying about marketing.</p>
+      <div class="cta-row">
+        <a class="btn" href="#audit">Get my free audit</a>
+        <a class="btn btn-ghost" href="tel:+13159536939">Call 315-953-6939</a>
+      </div>
+    </div>
+    <img class="hero-img" src="martin-office.jpg" alt="SORT Digital digital marketing agency in Martin, Tennessee" width="640" height="480" onerror="this.style.display='none'">
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Why Martin businesses work with SORT Digital</h2>
+      <ul class="why">
+        <li><strong>We're local.</strong> We know Martin, Union City, Dresden, Paris and the rest of West Tennessee, and you can meet us in person.</li>
+        <li><strong>Clear results.</strong> You'll see how many people find you, call you and visit your site every month.</li>
+        <li><strong>No long-term contracts.</strong> Pick the plan you need and change it when your business changes.</li>
+        <li><strong>Modern tools.</strong> We use AI-powered marketing to get more done for local budgets.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Digital marketing services in Martin, TN</h2>
+      <p class="sub">Everything a local business needs to be found online and turn searches into customers.</p>
+      <div class="grid">
+        <div class="card"><h3>SEO in Martin, TN</h3><p>Show up when Martin residents search for what you offer. We improve your website, fix technical issues and build pages that rank for local searches.</p></div>
+        <div class="card"><h3>Google Business Profile</h3><p>Appear on Google Maps and in "near me" results. We set up and optimize your profile, add photos and posts, and help you collect more reviews.</p></div>
+        <div class="card"><h3>Website design</h3><p>Fast, mobile-friendly websites that turn visitors into calls and bookings, built to rank on Google from day one.</p></div>
+        <div class="card"><h3>Social media marketing</h3><p>Facebook, Instagram and Google campaigns that reach people in Martin and across West Tennessee.</p></div>
+        <div class="card"><h3>AI for small business</h3><p>Chat assistants that answer customer questions and take bookings after hours, so you never miss a lead.</p></div>
+        <div class="card"><h3>Pet business marketing</h3><p>SEO and marketing for vet clinics, groomers, pet stores and pet brands, locally and nationwide.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Serving Martin and West Tennessee</h2>
+      <p class="sub">Restaurants, salons, contractors, clinics, pet businesses, retail shops and service companies across the region.</p>
+      <div class="areas">
+        <span>Martin, TN</span><span>Union City, TN</span><span>Dresden, TN</span><span>Paris, TN</span><span>Jackson, TN</span><span>Weakley County</span><span>Obion County</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="grid steps">
+        <div class="card"><h3>Free audit</h3><p>We check your Google profile, website speed, SEO basics, reviews and social media.</p></div>
+        <div class="card"><h3>Simple plan</h3><p>We show you what's holding you back and what to fix first.</p></div>
+        <div class="card"><h3>We get to work</h3><p>You run your business. We handle the marketing and report back every month.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Frequently asked questions</h2>
+      <details><summary>How long does SEO take for a Martin, TN business?</summary><p>Most local businesses see better Google Maps visibility within a few weeks. Ranking higher on Google search usually takes 3 to 6 months of steady work.</p></details>
+      <details><summary>Do I need a new website?</summary><p>Not always. Your free audit shows whether your current site can be improved or needs replacing.</p></details>
+      <details><summary>Do you only work with businesses in Martin?</summary><p>No. We're based in Martin and serve all of West Tennessee, and we work with businesses nationwide online.</p></details>
+      <details><summary>How much does digital marketing cost?</summary><p>We offer three plans you can buy separately, with no long-term contracts. Your free audit includes a recommendation for your budget.</p></details>
+    </div>
+  </section>
+
+  <section id="audit">
+    <div class="wrap">
+      <div class="audit">
+        <h2>Get your free online-presence audit</h2>
+        <p>Find out exactly how your Martin business looks online: Google profile, website speed, SEO basics, reviews and social media. Free, with a simple plan to fix what's holding you back.</p>
+        <form action="https://formspree.io/f/xjyyyopn" method="POST">
+          <input type="hidden" name="_subject" value="New audit request - Martin, TN page">
+          <input type="hidden" name="source" value="martin-tn-digital-marketing">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="text" name="business" placeholder="Business name" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="tel" name="phone" placeholder="Phone">
+          <input type="url" name="website" placeholder="Website (if you have one)" style="grid-column: 1 / -1;">
+          <textarea name="message" placeholder="What would you like more of? Calls, bookings, foot traffic..."></textarea>
+          <button class="btn" type="submit">Get my free audit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>SORT Digital</strong> · Digital marketing agency in Martin, Tennessee · <a href="tel:+13159536939">315-953-6939</a> · <a href="mailto:hello@sortdigital.co">hello@sortdigital.co</a></p>
+    <p>Serving Martin, Union City, Dresden, Paris, Jackson and West Tennessee. <a href="https://sortdigital.co/">Back to home</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
